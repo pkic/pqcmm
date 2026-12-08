@@ -2665,7 +2665,7 @@ levels:
   - number: 5
     name: Optimized
     title: Level 5 (Optimized) - PQC Maturity Model (PQCMM)
-    description: A product at Level 5 defaults to quantum-safe algorithms, meets performance benchmarks, follows NIST-approved standards, and uses independently verified cryptographic implementations.
+    description: A product at Level 5 defaults to quantum-safe algorithms, meets performance benchmarks, follows recognized post-quantum standards, and uses independently verified cryptographic implementations.
     summary: Level 5 is the gold standard — PQC is the default, performance is benchmarked, implementations are independently verified. The product is fully optimised for a post-quantum world.
     sourcePage: /wg/pqc/pqcmm/levels/5-optimized/
 
@@ -2971,11 +2971,11 @@ levels:
               response:
                 fields:
                   - key: primaryStandards
-                    label: NIST-approved standards implemented as the primary algorithm suite
+                    label: Algorithms and parameter sets per role, with the standard or recommendation each follows
                     type: textarea
                     rows: 3
                     required: true
-                    hint: Record the exact FIPS designation and publication date for each.
+                    hint: Record the exact designation and publication date for each.
                   - key: algorithmNaming
                     label: Algorithm naming used by the implementation
                     type: select
@@ -2988,14 +2988,14 @@ levels:
                       - value: mixed
                         label: Mixed naming across components
                   - key: publicationUrls
-                    label: FIPS publication URLs
+                    label: Publication URLs
                     type: textarea
                     rows: 3
                     required: false
 
             - id: 5.4.2
               question: Does the CBOM confirm that algorithm usage matches the declared standards? Cross-reference the CBOM against the declared algorithms.
-              guidance: "Run a CBOM analysis. Record: tool name and version, date run, and for each algorithm entry checked — the name found in the CBOM and whether it matches the FIPS name. A CBOM entry showing \"Kyber-768\" instead of \"ML-KEM-768\", or \"Dilithium-3\" instead of \"ML-DSA-65\", is a documentation discrepancy when 5.4.1 holds conformance evidence, and disqualifies Level 5 only when nonconformance is shown. Sample at least three entries per algorithm type and record the results individually."
+              guidance: "Run a CBOM analysis. Record: tool name and version, date run, and for each algorithm entry checked — the name found in the CBOM and whether it matches the name in the standard. A CBOM entry showing \"Kyber-768\" instead of \"ML-KEM-768\", or \"Dilithium-3\" instead of \"ML-DSA-65\", is a documentation discrepancy when 5.4.1 holds conformance evidence, and disqualifies Level 5 only when nonconformance is shown. Sample at least three entries per algorithm type and record the results individually."
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -3008,13 +3008,13 @@ levels:
                     type: date
                     required: true
                   - key: sampledAlgorithms
-                    label: Sampled CBOM algorithms and FIPS-name comparison
+                    label: Sampled CBOM algorithms compared with the names in the standard
                     type: textarea
                     rows: 6
                     required: true
                 evidence:
                   label: Analyzed CBOM and cross-reference results
-                  description: Attach the machine-readable CBOM and analysis results used to compare declared algorithms with their FIPS names.
+                  description: Attach the machine-readable CBOM and analysis results used to compare declared algorithms with the names in the standard.
                   required: true
                   acceptedMediaTypes:
                     - application/json
