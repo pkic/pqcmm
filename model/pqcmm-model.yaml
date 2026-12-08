@@ -1567,6 +1567,7 @@ levels:
                     label: Quantum-safety analysis tool and version
                     type: text
                     required: true
+                    hint: Enter "none" when the comparison was made by review, without a tool.
                   - key: toolVsDisclosureGaps
                     label: Gaps between tool findings and vendor disclosure
                     type: textarea
@@ -1713,6 +1714,8 @@ levels:
                         label: Valid
                       - value: warnings
                         label: Valid with warnings
+                      - value: not-run
+                        label: Validator not run
                       - value: invalid
                         label: Invalid
                 evidence:
@@ -2105,7 +2108,7 @@ levels:
         title: How to assess
         placement: before-assessment
         body: |-
-          At Level 3, the assessor must validate inventory completeness and SBOM accuracy using tooling, not just documentation review. The most significant findings at this level are gaps between what tools report and what the vendor discloses. **A complete Level 3 assessment must also work through all [Level 1](/wg/pqc/pqcmm/levels/1-initial/#assessment-questions) and [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#assessment-questions) questions.**
+          At Level 3, the assessor checks inventory completeness and SBOM accuracy against the product's documentation, source code, or tool output, and records which. The most significant findings at this level are gaps between what that check shows and what the vendor discloses. **A complete Level 3 assessment must also work through all [Level 1](/wg/pqc/pqcmm/levels/1-initial/#assessment-questions) and [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#assessment-questions) questions.**
 
       - id: 3.s.4
         title: Suggested Procurement Actions
@@ -3003,6 +3006,7 @@ levels:
                     label: CBOM analysis tool and version
                     type: text
                     required: true
+                    hint: Enter "none" when the comparison was made by review, without a tool.
                   - key: analysisDate
                     label: Analysis date
                     type: date
