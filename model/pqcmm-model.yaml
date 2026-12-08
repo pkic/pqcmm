@@ -2755,7 +2755,7 @@ levels:
           questions:
             - id: 5.2.1
               question: What is the default algorithm configuration for each feature area in a fresh installation?
-              guidance: "The assessor should perform or observe a fresh installation. Record: installation method (binary installer / container image / cloud deployment), environment (OS version, cloud provider, hardware type), and the configuration captured (exported configuration file, screenshot of settings UI, or API response for the default configuration endpoint — record which method was used). Verify that quantum-safe algorithms appear as the default without any manual modification. A finding based on documentation review only — without a fresh installation test — must be flagged as \"not independently reproduced\"."
+              guidance: "The assessor should perform or observe a fresh installation. Record: installation method (binary installer / container image / cloud deployment), environment (OS version, cloud provider, hardware type), and the configuration captured (exported configuration file, screenshot of settings UI, or API response for the default configuration endpoint — record which method was used). Verify that quantum-safe algorithms appear as the default without any manual modification. A finding based on documentation or source code review only, without a fresh installation, must be flagged as \"not independently reproduced\"."
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -2774,11 +2774,14 @@ levels:
                         label: Package manager
                       - value: other
                         label: Other
+                      - value: not-installed
+                        label: No installation performed
                   - key: environment
                     label: Environment used for the fresh installation
                     type: textarea
                     rows: 3
                     required: true
+                    hint: Enter "none" when no installation was performed.
                   - key: captureMethod
                     label: How the default configuration was captured
                     type: select
@@ -2790,6 +2793,8 @@ levels:
                         label: Settings screenshot
                       - value: api-response
                         label: Default-configuration API response
+                      - value: source-code
+                        label: Source code review, not independently reproduced
                       - value: documentation-only
                         label: Documentation only, not independently reproduced
                   - key: defaultsQuantumSafe
