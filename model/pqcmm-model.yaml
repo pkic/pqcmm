@@ -1496,7 +1496,7 @@ levels:
 
             - id: 3.2.3
               question: How frequently is the inventory reviewed and updated?
-              guidance: Request the inventory for the current and one previous product release. Record its version and last review date, and compare it with relevant product changes. An unchanged inventory is fine when the review confirms it; unexplained omissions or outdated entries are a process gap.
+              guidance: Request the inventory for the current and one previous product release. Record its version and last review date, and compare it with relevant product changes. An unchanged inventory is fine when the review confirms it; unexplained omissions or outdated entries are a process gap. For the first release with an inventory, record that no previous inventory exists.
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -1524,7 +1524,8 @@ levels:
                   - key: previousInventoryDate
                     label: Previous inventory date
                     type: date
-                    required: true
+                    required: false
+                    hint: Leave empty for the first release with an inventory.
                   - key: comparisonOutcome
                     label: Current-to-previous inventory comparison
                     type: textarea
@@ -1532,7 +1533,7 @@ levels:
                     required: true
                 evidence:
                   label: Current and previous cryptographic inventories
-                  description: Attach the inventories for the assessed release and the preceding release used for the update comparison.
+                  description: Attach the inventory for the assessed release and, where one exists, the preceding release used for the update comparison.
                   required: true
                   acceptedMediaTypes:
                     - application/pdf
@@ -1754,7 +1755,7 @@ levels:
 
             - id: 3.4.3
               question: Is the SBOM updated with each product release?
-              guidance: Request SBOMs for the current and one previous release. Compare the library entries and version numbers. If two SBOMs are identical for releases that should have included dependency updates, the SBOM process is likely not integrated with the build pipeline — record this as a process gap. Record the version and date of each SBOM compared.
+              guidance: Request SBOMs for the current and one previous release. Compare the library entries and version numbers. If two SBOMs are identical for releases that should have included dependency updates, the SBOM process is likely not integrated with the build pipeline — record this as a process gap. Record the version and date of each SBOM compared. For the first release with an SBOM, record that no previous SBOM exists.
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -1765,7 +1766,8 @@ levels:
                   - key: previousReleaseDate
                     label: Previous-release SBOM date
                     type: date
-                    required: true
+                    required: false
+                    hint: Leave empty for the first release with an SBOM.
                   - key: comparisonOutcome
                     label: Release-to-release SBOM comparison
                     type: textarea
@@ -1773,7 +1775,7 @@ levels:
                     required: true
                 evidence:
                   label: Current and previous release SBOMs
-                  description: Attach both machine-readable SBOMs used to confirm that the inventory is updated with each release.
+                  description: Attach the machine-readable SBOM for the assessed release and, where one exists, the preceding release used for the comparison.
                   required: true
                   acceptedMediaTypes:
                     - application/json
