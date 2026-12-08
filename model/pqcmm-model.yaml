@@ -3034,10 +3034,15 @@ levels:
               # Answer form shown by the assessment tool.
               response:
                 fields:
+                  - key: validated
+                    label: Cryptographic module validated
+                    type: boolean
+                    required: true
+                    hint: When yes, give the details below.
                   - key: scheme
                     label: Validation scheme
                     type: select
-                    required: true
+                    required: false
                     options:
                       - value: fips-140-3
                         label: FIPS 140-3
@@ -3054,17 +3059,11 @@ levels:
                   - key: validationDate
                     label: Validation date
                     type: date
-                    required: true
+                    required: false
                   - key: moduleVersion
                     label: Validated module and version
                     type: text
-                    required: true
-                rules:
-                  - kind: at-least-one
-                    fields:
-                      - certificateNumber
-                      - listingUrl
-                    message: Provide the certificate number or authoritative validation listing URL.
+                    required: false
                 evidence:
                   label: Cryptographic module validation certificate
                   description: Attach the certificate or validation record when it is not fully available through the authoritative URL above.
@@ -3084,6 +3083,7 @@ levels:
                     label: Common Criteria evaluation conducted
                     type: boolean
                     required: true
+                    hint: When yes, give the details below.
                   - key: certificateReference
                     label: Certificate reference
                     type: text
@@ -3115,7 +3115,7 @@ levels:
                     label: Cryptographic implementation evaluation scope
                     type: textarea
                     rows: 4
-                    required: true
+                    required: false
                 evidence:
                   label: Common Criteria certificate and Security Target
                   description: Attach the certificate and Security Target when they are not available through the authoritative URL above.
@@ -3183,14 +3183,15 @@ levels:
                     label: Third-party cryptographic audit available
                     type: boolean
                     required: true
+                    hint: When yes, give the details below.
                   - key: auditFirm
                     label: Audit firm
                     type: text
-                    required: true
+                    required: false
                   - key: auditDate
                     label: Audit report date
                     type: date
-                    required: true
+                    required: false
                   - key: reportUrl
                     label: Public audit report URL
                     type: url
@@ -3198,12 +3199,12 @@ levels:
                   - key: reportReference
                     label: Audit report reference
                     type: text
-                    required: true
+                    required: false
                   - key: auditScope
                     label: Audited components, algorithms, methods, and tools
                     type: textarea
                     rows: 6
-                    required: true
+                    required: false
                 evidence:
                   label: Third-party cryptographic audit report
                   description: Attach the audit report or shareable redacted report covering the quantum-safe implementation and methodology.
