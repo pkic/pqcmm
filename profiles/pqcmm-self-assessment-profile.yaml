@@ -104,9 +104,10 @@ runtime:
       hint: "Only when the result depends on a crypto library the product does not ship. One line per library with its minimum version, for example: OpenSSL 3.5 or later (system library). The result is claimed for builds that meet these minimums."
 
     - key: assessorName
-      label: Person completing the assessment
+      label: Person or tool completing the assessment
       component: text
-      required: false
+      required: true
+      hint: For an automated assessment, name the tool and its version.
 
     - key: assessorOrganization
       label: Assessor organization
