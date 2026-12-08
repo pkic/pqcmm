@@ -837,6 +837,10 @@ levels:
                         label: Written statement under NDA
                       - value: verbal
                         label: Verbal only, unconfirmed
+                      - value: none
+                        label: No roadmap or commitment
+                      - value: not-applicable
+                        label: Not applicable, Level 2 is already met
                   - key: sourceReference
                     label: Roadmap URL or document reference, with date
                     type: text
