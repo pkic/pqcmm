@@ -1028,7 +1028,7 @@ levels:
 
             - id: 2.2.2
               question: In which product components or functional areas is each quantum-safe algorithm used in production?
-              guidance: "Request a per-component breakdown and record each entry with: component name, algorithm, parameter set, and usage context — e.g., \"ML-KEM-768 — TLS 1.3 key exchange — server-side\". Blanket claims (\"we use ML-KEM everywhere\") must be decomposed into specific component entries before recording."
+              guidance: "Reuse the 1.3.1 and 1.3.2 records where they still apply to the production release. Record each entry with: component name, algorithm, parameter set, and usage context — e.g., \"ML-KEM-768 — TLS 1.3 key exchange — server-side\". Blanket claims (\"we use ML-KEM everywhere\") must be decomposed into specific component entries before recording."
               # Answer form shown by the assessment tool.
               response:
                 fields:
