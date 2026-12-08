@@ -366,7 +366,7 @@ levels:
     # Assessment. The record an assessor keeps, then the questions to ask, by group.
     assessment:
       methodology: |-
-        Existing documentation, source code and test results may be reused where they directly support the requirement for the assessed version, configuration, and scope. Cite the exact section or result for each requirement; a generic document reference is insufficient. Reuse does not waive any criterion. Record whether evidence was reviewed, a test was observed, or a test was independently reproduced, and identify gaps.
+        **Evidence rule for all levels.** Existing documentation, source code and test results may be reused where they directly support the requirement for the assessed version, configuration, and scope. Cite the exact section or result for each requirement; a generic document reference is insufficient. Reuse does not waive any criterion. Record whether evidence was reviewed, a test was observed, or a test was independently reproduced, and identify gaps.
 
         The assessment report must record:
 
@@ -939,7 +939,7 @@ levels:
     # Assessment. The record an assessor keeps, then the questions to ask, by group.
     assessment:
       methodology: |-
-        Existing documentation, source code and test results may be reused where they directly support the requirement for the assessed version, configuration, and scope. Cite the exact section or result for each requirement; a generic document reference is insufficient. Reuse does not waive any criterion. Record whether evidence was reviewed, a test was observed, or a test was independently reproduced, and identify gaps.
+        The evidence rule stated at [Level 1](/wg/pqc/pqcmm/levels/1-initial/) applies.
 
         The assessment report must record:
 
@@ -1415,7 +1415,7 @@ levels:
     # Assessment. The record an assessor keeps, then the questions to ask, by group.
     assessment:
       methodology: |-
-        Existing documentation, source code and test results may be reused where they directly support the requirement for the assessed version, configuration, and scope. Cite the exact section or result for each requirement; a generic document reference is insufficient. Reuse does not waive any criterion. Record whether evidence was reviewed, a test was observed, or a test was independently reproduced, and identify gaps.
+        The evidence rule stated at [Level 1](/wg/pqc/pqcmm/levels/1-initial/) applies.
 
         The assessment report must record:
 
@@ -2193,7 +2193,7 @@ levels:
     # Assessment. The record an assessor keeps, then the questions to ask, by group.
     assessment:
       methodology: |-
-        Existing documentation, source code and test results may be reused where they directly support the requirement for the assessed version, configuration, and scope. Cite the exact section or result for each requirement; a generic document reference is insufficient. Reuse does not waive any criterion. Record whether evidence was reviewed, a test was observed, or a test was independently reproduced, and identify gaps.
+        The evidence rule stated at [Level 1](/wg/pqc/pqcmm/levels/1-initial/) applies.
 
         The assessment report must record:
 
@@ -2732,7 +2732,7 @@ levels:
     # Assessment. The record an assessor keeps, then the questions to ask, by group.
     assessment:
       methodology: |-
-        Existing documentation, source code and test results may be reused where they directly support the requirement for the assessed version, configuration, and scope. Cite the exact section or result for each requirement; a generic document reference is insufficient. Reuse does not waive any criterion. Record whether evidence was reviewed, a test was observed, or a test was independently reproduced, and identify gaps.
+        The evidence rule stated at [Level 1](/wg/pqc/pqcmm/levels/1-initial/) applies.
 
         The assessment report must record:
 
