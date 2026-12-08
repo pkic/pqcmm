@@ -2686,7 +2686,7 @@ levels:
         title: How to assess
         placement: before-assessment
         body: |-
-          At Level 5, claims must be verified directly — not accepted on the vendor's word. Every significant claim requires either an independent public database check (CMVP, CAVP) or an assessor-performed test with a recorded outcome. **A complete Level 5 assessment must also work through all [Level 1](/wg/pqc/pqcmm/levels/1-initial/#assessment-questions), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#assessment-questions), [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#assessment-questions), and [Level 4](/wg/pqc/pqcmm/levels/4-managed/#assessment-questions) questions.**
+          At Level 5, claims must be verified directly — not accepted on the vendor's word. Every significant claim is backed by evidence the assessor checked: a public record such as a CMVP or CAVP listing, documentation, source code, or a test with a recorded outcome. **A complete Level 5 assessment must also work through all [Level 1](/wg/pqc/pqcmm/levels/1-initial/#assessment-questions), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#assessment-questions), [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#assessment-questions), and [Level 4](/wg/pqc/pqcmm/levels/4-managed/#assessment-questions) questions.**
 
       - id: 5.s.3
         title: Suggested Procurement Actions
