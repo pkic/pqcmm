@@ -2984,7 +2984,7 @@ levels:
                       - value: fips-names
                         label: Final standard names (ML-KEM, ML-DSA, SLH-DSA)
                       - value: draft-names
-                        label: Pre-standardisation names, which is a finding
+                        label: Pre-standardisation names (Kyber, Dilithium, SPHINCS+)
                       - value: mixed
                         label: Mixed naming across components
                   - key: publicationUrls
