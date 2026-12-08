@@ -1176,6 +1176,16 @@ levels:
                     label: Certificate or result number
                     type: text
                     required: false
+                  - key: functionalSecurityTest
+                    label: Functional security test record
+                    type: text
+                    required: false
+                    hint: Document or result reference for the feature as configured for production.
+                  - key: smokePerformanceTest
+                    label: Smoke performance test record
+                    type: text
+                    required: false
+                    hint: Document or result reference for the stated post-quantum workload.
                 rules:
                   - kind: at-least-one
                     fields:
