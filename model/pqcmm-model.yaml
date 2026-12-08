@@ -844,7 +844,7 @@ levels:
 
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
-      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above.
+      introduction: Artifacts a vendor should be able to provide for this level. The assessment questions above give the requirements for each.
       items:
         - id: 1.e.1
           text: Release notes or changelog entry confirming availability of the quantum-safe feature.
@@ -1351,7 +1351,7 @@ levels:
 
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
-      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-initial/#evidence-checklist) remain required.
+      introduction: Artifacts a vendor should be able to provide for this level. The assessment questions above give the requirements for each. The artifacts of the lower levels remain required.
       items:
         - id: 2.e.1
           text: GA release announcement or product changelog confirming production availability.
@@ -2038,7 +2038,7 @@ levels:
 
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
-      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-initial/#evidence-checklist) and [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#evidence-checklist) remain required.
+      introduction: Artifacts a vendor should be able to provide for this level. The assessment questions above give the requirements for each. The artifacts of the lower levels remain required.
       items:
         - id: 3.e.1
           text: Cryptographic inventory document or summary (publicly available or under NDA), covering every category in the Cryptographic Inventory Taxonomy.
@@ -2642,7 +2642,7 @@ levels:
 
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
-      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-initial/#evidence-checklist), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#evidence-checklist), and [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#evidence-checklist) remain required.
+      introduction: Artifacts a vendor should be able to provide for this level. The assessment questions above give the requirements for each. The artifacts of the lower levels remain required.
       items:
         - id: 4.e.1
           text: CBOM in a machine-readable format, for example CycloneDX with the cryptography extension.
@@ -3215,7 +3215,7 @@ levels:
 
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
-      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-initial/#evidence-checklist), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#evidence-checklist), [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#evidence-checklist), and [Level 4](/wg/pqc/pqcmm/levels/4-managed/#evidence-checklist) remain required.
+      introduction: Artifacts a vendor should be able to provide for this level. The assessment questions above give the requirements for each. The artifacts of the lower levels remain required.
       items:
         - id: 5.e.1
           text: Product documentation confirming quantum-safe defaults with change instructions for legacy opt-in.
