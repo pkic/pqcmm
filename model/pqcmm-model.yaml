@@ -354,7 +354,7 @@ levels:
             - 1.2.4
 
         - id: 1.1.2
-          text: The feature can be enabled — typically manually, via a configuration flag, or through a dedicated beta/preview channel.
+          text: The quantum-safe feature is on by default or can be enabled, for example through a configuration setting or a beta or preview channel.
           assessmentQuestionIds:
             - 1.4.1
 
