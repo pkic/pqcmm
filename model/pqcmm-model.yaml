@@ -1575,8 +1575,8 @@ levels:
                     hint: Record each gap individually with component, algorithm, and the vendor's explanation.
 
             - id: 3.3.2
-              question: "For each non-quantum-safe feature: is the risk formally documented with a target remediation date?"
-              guidance: "Record each non-quantum-safe feature with: algorithm name and parameter set, component, risk acceptance statement reference (document title, version, date), and target remediation version/date. \"Some legacy features remain\" without a feature-by-feature breakdown is not acceptable. Each non-quantum-safe feature must have its own entry."
+              question: "For each non-quantum-safe feature: is the risk formally documented, with planned remediation, risk acceptance, or a compensating control?"
+              guidance: "Record each non-quantum-safe feature with: algorithm name and parameter set, component, and its documented treatment: the target remediation version or date, the risk acceptance statement reference (document title, version, date), or the compensating control. \"Some legacy features remain\" without a feature-by-feature breakdown is not acceptable. Each non-quantum-safe feature must have its own entry."
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -1586,7 +1586,7 @@ levels:
                     nonSupportingValues: [false]
                     required: true
                   - key: remediationEntries
-                    label: Risk entries with algorithm, component, risk acceptance reference, and target remediation
+                    label: Risk entries with algorithm, component, and documented treatment
                     type: textarea
                     rows: 5
                     required: true
