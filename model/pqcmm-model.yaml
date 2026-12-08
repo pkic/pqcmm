@@ -236,15 +236,20 @@ levels:
 
             - id: 0.2.3
               question: Have you assigned a role or team responsible for the PQC migration of this product?
-              expectedInput: Role title or department name.
+              expectedInput: Yes or no, with the role title or department name for yes.
               purpose: Ensures there is clear accountability and a point of contact for future PQC-related discussions. This reduces continuity risk during the quantum-safe transition.
               # Answer form shown by the assessment tool.
               response:
                 fields:
+                  - key: assigned
+                    label: Role or team assigned
+                    type: boolean
+                    required: true
                   - key: accountableRole
                     label: Accountable role or team
                     type: text
-                    required: true
+                    required: false
+                    hint: Role title or department name, when one is assigned.
 
             - id: 0.2.4
               question: Have you published a statement of direction or roadmap for PQC for this product?
