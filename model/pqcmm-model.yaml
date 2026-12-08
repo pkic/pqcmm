@@ -100,7 +100,7 @@ levels:
         title: Scope
         placement: after-criteria
         body: |-
-          Note: Possessing an SBOM, CBOM, or an internal PQC risk assessment does not elevate a product beyond Level 0 on its own. While these artifacts are highly valuable for planning, a vendor can have all of them and still be in the very early stages of their quantum readiness journey with no actual quantum-safe implementation. Their presence or absence is recorded as separate risk indicators in the [Supplier Intake Questions](#supplier-intake-questions) below.
+          An SBOM, a CBOM, or an internal PQC risk assessment does not by itself raise a product above Level 0: a vendor can have all three and still have no quantum-safe implementation. Whether they exist is recorded as a risk indicator in the [Supplier Intake Questions](#supplier-intake-questions) below.
 
       - id: 0.s.3
         title: Using Level 0
