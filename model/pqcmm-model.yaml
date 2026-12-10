@@ -294,6 +294,125 @@ levels:
                     rows: 3
                     required: false
 
+            - id: 0.2.7
+              question: What change will the product need to support quantum-safe algorithms, and without hardware replacement or a major architectural change, what is the highest PQCMM level you realistically expect it to reach?
+              expectedInput: The kind of change needed, the highest level expected without hardware replacement or a major architectural change (or "not yet determined"), and the constraint that applies.
+              purpose: Shows early whether a hardware, firmware or architectural constraint could cap the product below the level a buyer needs, and what kind of migration work to plan for. This is a supplier-stated estimate, not a verified claim; crypto agility is assessed at Level 3 (criterion 3.1.4). "Not yet determined" is a valid answer.
+              # Answer form shown by the assessment tool.
+              response:
+                fields:
+                  - key: requiredChange
+                    label: Change needed to support quantum-safe algorithms
+                    type: multiselect
+                    required: true
+                    hint: Tick every kind of change that applies.
+                    options:
+                      - value: configuration
+                        label: Configuration change
+                      - value: software-firmware-update
+                        label: Software or firmware update
+                      - value: hardware-replacement
+                        label: Hardware replacement
+                      - value: architectural-change
+                        label: Major architectural change
+                      - value: not-yet-determined
+                        label: Not yet determined
+                  - key: expectedCeilingLevel
+                    label: Highest level expected without hardware replacement or a major architectural change
+                    type: select
+                    required: true
+                    options:
+                      - value: "0"
+                        label: Level 0
+                      - value: "1"
+                        label: Level 1
+                      - value: "2"
+                        label: Level 2
+                      - value: "3"
+                        label: Level 3
+                      - value: "4"
+                        label: Level 4
+                      - value: "5"
+                        label: Level 5
+                      - value: not-yet-determined
+                        label: Not yet determined
+                  - key: constraint
+                    label: Constraint that drives the change or limits the level
+                    type: textarea
+                    rows: 3
+                    required: false
+                    hint: For example, a hardware security module or secure element that cannot load a new algorithm, a trust anchor fixed in ROM, or firmware that cannot hold larger keys and signatures. Refer to existing documentation rather than repeating it.
+                  - key: customerPrerequisites
+                    label: Changes the customer must make
+                    type: textarea
+                    rows: 2
+                    required: false
+                    hint: For example, a platform upgrade, new client software, or new trust anchors on relying parties.
+
+            - id: 0.2.8
+              question: Is the PQC migration of this product blocked by a dependency on another product, component, service, certificate authority or trust anchor, or standard?
+              expectedInput: Yes, no, or unknown; for yes, each material dependency with what is needed, whether its availability is confirmed, and any mitigation.
+              purpose: Shows which suppliers are blocked by something outside their control, so the buyer can track the actual constraint rather than only the target date in 0.2.1, and can see shared upstream risk across a supply chain, such as one library or one certificate authority blocking several suppliers. Trust decided outside the supplier counts as a dependency, for example a certificate authority, root program or platform trust store that changes the algorithms it accepts. So does randomness the product does not control. If the entropy source or random bit generator it relies on is weak or loses its validation, the product cannot fix it by configuration. These are supplier-stated planning inputs; they do not change any criterion or level.
+              # Answer form shown by the assessment tool.
+              response:
+                fields:
+                  - key: blocked
+                    label: Migration blocked by a dependency
+                    type: select
+                    required: true
+                    options:
+                      - value: "yes"
+                        label: "Yes"
+                      - value: "no"
+                        label: "No"
+                      - value: unknown
+                        label: Unknown
+                  - key: dependencyTypes
+                    label: Kinds of dependency
+                    type: multiselect
+                    required: false
+                    allowCustom: true
+                    hint: Complete when the answer is yes. Add any kind that is not listed.
+                    options:
+                      - value: library
+                        label: Cryptographic library or toolkit
+                      - value: hardware-firmware
+                        label: Hardware or firmware, such as an HSM, secure element or TPM
+                      - value: third-party-product
+                        label: Third-party product or service
+                      - value: certificate-authority
+                        label: Certificate authority, root program or trust anchor
+                      - value: random-bit-generation
+                        label: Random bit generation or entropy source, such as an operating system or FIPS provider, a virtual machine or container platform, an HSM or a cloud KMS
+                      - value: standard
+                        label: Standard or specification not yet final
+                  - key: dependencies
+                    label: Each material dependency
+                    type: textarea
+                    rows: 4
+                    required: false
+                    hint: For each, what is needed, which product milestone it affects, and whether its availability is confirmed, supplier-estimated or unknown.
+                  - key: mitigation
+                    label: Impact of a delay, and any alternative or mitigation
+                    type: textarea
+                    rows: 3
+                    required: false
+                    hint: '"None identified" is a valid answer.'
+                  - key: trustAnchorChange
+                    label: How the product can change its certificate authority, trust anchor or signing hierarchy
+                    type: select
+                    required: false
+                    hint: Complete when a certificate authority or trust anchor is a dependency, and note in the field above what relying parties must change to follow.
+                    options:
+                      - value: configuration
+                        label: By configuration
+                      - value: software-firmware-update
+                        label: By a software or firmware update
+                      - value: hardware-replacement
+                        label: Only by hardware replacement
+                      - value: unknown
+                        label: Unknown
+
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
       introduction: ""
