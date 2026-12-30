@@ -146,15 +146,27 @@ levels:
           questions:
             - id: 0.2.1
               question: By what date do you expect to reach Level 1 — with at least one quantum-safe algorithm available for evaluation? Optionally, give the dates you expect or commit to for Levels 2 to 5.
-              expectedInput: Date (YYYY-MM-DD) for Level 1; optional dates for Levels 2 to 5, each marked expected or committed.
+              expectedInput: Level 1 status, with a date (YYYY-MM-DD) when a target is set; optional dates for Levels 2 to 5, each marked expected or committed.
               purpose: Helps both the organization and the vendor set a concrete milestone for the supplier roadmap and ensures clear communication of the post-quantum cryptography (PQC) timeline. Later dates show whether a roadmap exists beyond the first step; leaving them empty is valid.
               # Answer form shown by the assessment tool.
               response:
                 fields:
+                  - key: level1Status
+                    label: Level 1 status
+                    type: select
+                    required: true
+                    options:
+                      - value: reached
+                        label: Level 1 already reached
+                      - value: planned
+                        label: Target date set
+                      - value: no-date
+                        label: No target date
                   - key: targetDate
                     label: Target date for Level 1
                     type: date
-                    required: true
+                    required: false
+                    hint: Give the date when a target date is set.
                   - key: level2Date
                     label: Target date for Level 2
                     type: date
