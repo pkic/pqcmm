@@ -119,6 +119,13 @@ runtime:
       component: date
       required: true
 
+    - key: assessmentMethod
+      label: How the assessment was performed
+      component: textarea
+      rows: 2
+      required: true
+      hint: Documentation review, source code review, technical testing, or a combination. Name the main sources, such as the documentation site, the source repository and tag, or the test environment.
+
   # Checks across those details.
   subjectRules:
     - kind: at-least-one
@@ -142,7 +149,7 @@ runtime:
 
     - id: assessment
       label: About this assessment
-      fields: [assessorName, assessorOrganization, assessmentDate, name]
+      fields: [assessorName, assessorOrganization, assessmentDate, assessmentMethod, name]
 
   # How each assessment question is answered: the possible findings, and the
   # default answer field and evidence request for assessment and intake questions.
