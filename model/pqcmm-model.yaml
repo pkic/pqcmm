@@ -657,7 +657,7 @@ levels:
 
             - id: 1.4.2
               question: Is the enablement process documented in official product documentation? Provide the URL and section reference.
-              guidance: Record the documentation URL and confirm it is accessible for the assessed product version (not a newer release or generic page). Documentation that exists only in an internal wiki or internal knowledge base does not satisfy this criterion — it must be accessible to customers.
+              guidance: Record the documentation URL and confirm it is accessible for the assessed product version (not a newer release or generic page). Documentation that is not versioned covers the assessed version when that version is the current release on the date accessed. Documentation that exists only in an internal wiki or internal knowledge base does not satisfy this criterion — it must be accessible to customers.
               # Answer form shown by the assessment tool.
               response:
                 fields:
