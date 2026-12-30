@@ -303,11 +303,11 @@ levels:
 # Level 1 · Initial
 # ============================================================================
   - number: 1
-    name: Initial
-    title: Level 1 (Initial) - PQC Maturity Model (PQCMM)
+    name: Baseline
+    title: Level 1 (Baseline) - PQC Maturity Model (PQCMM)
     description: A product at Level 1 has quantum-safe algorithms available for testing and evaluation, typically via manual configuration or beta features.
     summary: Level 1 means PQC is available for testing and evaluation. The vendor has started the journey — integration teams can begin compatibility assessments.
-    sourcePage: /wg/pqc/pqcmm/levels/1-initial/
+    sourcePage: /wg/pqc/pqcmm/levels/1-baseline/
 
     # Guidance sections, shown on the level page where "placement" says.
     sections:
