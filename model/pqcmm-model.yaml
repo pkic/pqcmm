@@ -294,6 +294,32 @@ levels:
                     rows: 3
                     required: false
 
+            - id: 0.2.6
+              question: Is any quantum-safe algorithm available for this product, and in which release channel?
+              expectedInput: Yes or no, with the release channel for yes.
+              purpose: Records the statement behind criterion 0.1.4 in a form that can be compared across products.
+              # Answer form shown by the assessment tool.
+              response:
+                fields:
+                  - key: quantumSafeAvailable
+                    label: Quantum-safe algorithm available
+                    type: boolean
+                    required: true
+                  - key: releaseChannel
+                    label: Release channel
+                    type: select
+                    required: false
+                    hint: Give the channel when an algorithm is available.
+                    options:
+                      - value: stable
+                        label: Stable
+                      - value: beta
+                        label: Beta
+                      - value: preview
+                        label: Preview
+                      - value: experimental
+                        label: Experimental
+
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
       introduction: ""
