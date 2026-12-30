@@ -1363,7 +1363,7 @@ levels:
           text: Configuration guide for enabling quantum-safe mode in a production environment.
 
         - id: 2.e.4
-          text: Interoperability test results or certificates, if available.
+          text: Standards-conformance and interoperability test results or certificates.
 
 # ============================================================================
 # Level 3 · Advanced
