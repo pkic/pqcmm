@@ -63,7 +63,7 @@ scoring:
     - met
     - not-met
     - partial
-  rule: Level 0 is established when all Level 0 criteria are met. Levels 1 through 5 are cumulative; the achieved level is the highest positive level for which every criterion at that level and every lower positive level is met. Partial progress does not establish a level.
+  rule: Level 0 is established when all Level 0 criteria are met. Levels 1 through 5 are cumulative; the achieved level is the highest positive level for which every criterion at that level and every lower positive level is met. Partial progress does not establish a level. A question that no criterion lists informs the report; it does not establish or block a level.
 
 # Levels, from Level 0 (the baseline) to Level 5. Each level includes every lower level.
 levels:
@@ -1236,7 +1236,7 @@ levels:
 
             - id: 2.3.4
               question: Are there known deviations from the referenced standard, and are these documented?
-              guidance: Record any documented deviation with the document reference (title, version, URL). If the vendor states there are none, record the date and source of that written statement. Deviations found by the assessor during independent testing that are not disclosed by the vendor are a disqualifying finding.
+              guidance: Record any documented deviation with the document reference (title, version, URL). If the vendor states there are none, record the date and source of that written statement. Deviations found by the assessor during independent testing that are not disclosed by the vendor are a finding against the criterion they affect, 2.1.2 or 2.1.4.
               # Answer form shown by the assessment tool.
               response:
                 fields:
