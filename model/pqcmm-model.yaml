@@ -1472,7 +1472,7 @@ levels:
 
             - id: 3.2.2
               question: Does each inventory entry include algorithm, parameter set, key size, usage context, and component?
-              guidance: Sample at least five entries across different components. For each sampled entry, record whether all five fields are present. An entry showing "ML-KEM" without a parameter set (512 / 768 / 1024) cannot be independently verified against a standard — flag each such entry.
+              guidance: Sample at least five entries across different components. For each sampled entry, record whether all five fields are present. An entry showing "ML-KEM" without a parameter set (512 / 768 / 1024) cannot be independently verified against a standard — flag each such entry. Where the parameter set fixes the key size (for example ML-KEM-768 or AES-256), the entry needs no separate key size.
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -2257,7 +2257,7 @@ levels:
 
             - id: 4.2.2
               question: Does the CBOM record algorithm, parameter set, key size, protocol context, and usage purpose per entry?
-              guidance: "Validate a sample of at least five entries across different components. For each: record whether all fields are present — algorithm, parameter set (e.g., ML-KEM-768 not just \"ML-KEM\"), key size, protocol context, and usage purpose. Record the sampling method (which entries were checked and why). An entry reading \"AES-256-GCM — TLS 1.3 record encryption — post-handshake\" is complete. An entry reading \"AES\" or \"ML-KEM\" without parameter set and context is not — record it as a gap."
+              guidance: "Validate a sample of at least five entries across different components. For each: record whether all fields are present — algorithm, parameter set (e.g., ML-KEM-768 not just \"ML-KEM\"), key size, protocol context, and usage purpose. Record the sampling method (which entries were checked and why). An entry reading \"AES-256-GCM — TLS 1.3 record encryption — post-handshake\" is complete. An entry reading \"AES\" or \"ML-KEM\" without parameter set and context is not — record it as a gap. Where the parameter set fixes the key size (for example ML-KEM-768 or AES-256), the entry needs no separate key size."
               # Answer form shown by the assessment tool.
               response:
                 fields:
