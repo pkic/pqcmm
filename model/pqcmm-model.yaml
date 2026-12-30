@@ -386,7 +386,7 @@ levels:
           questions:
             - id: 1.2.1
               question: Which quantum-safe algorithms are available for testing and evaluation?
-              guidance: "Record exact algorithm names and parameter sets (e.g., ML-KEM-768, ML-DSA-65 — not just \"ML-KEM\" or \"PQC\"). Request two URLs: (a) the product documentation page describing the feature; (b) the release notes for the version that introduced it. Both must be accessible to the assessor and must cover the assessed product version — not a future or generic version. Record both URLs and the date accessed."
+              guidance: "Record exact algorithm names and parameter sets (for example ML-KEM-768 and ML-DSA-65, not just \"ML-KEM\" or \"PQC\"). Record the product documentation URL for the feature, the release notes URL for the version that introduced it, or both, and the date accessed. Each source must be accessible to the assessor and cover the assessed product version, not a future or generic version."
               # Answer form shown by the assessment tool.
               response:
                 fields:
