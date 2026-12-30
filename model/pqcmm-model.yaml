@@ -45,7 +45,7 @@ model:
   id: pqcmm
   name: PQC Maturity Model
   abbreviation: PQCMM
-  version: 1.1.0
+  version: 1.2.0
   scope: product-or-service
   subjectLabel: Product or service
   description: A product- and service-centric model for evaluating post-quantum cryptography readiness.
@@ -109,7 +109,7 @@ levels:
           > [!NOTE]
           > Level 0 is a **self-declared starting point**, not an assessed state. Both criteria are vendor statements, so no evidence collection is needed to establish them. A vendor can legitimately self-declare Level 0 without any formal assessment process.
 
-          A formal assessment only begins when a vendor claims to have reached Level 1 or higher. At that point, the questions on the [Level 1 page](/wg/pqc/pqcmm/levels/1-initial/) apply.
+          A formal assessment only begins when a vendor claims to have reached Level 1 or higher. At that point, the questions on the [Level 1 page](/wg/pqc/pqcmm/levels/1-baseline/) apply.
 
       - id: 0.s.4
         title: Suggested Procurement Actions
@@ -300,14 +300,14 @@ levels:
       items: []
 
 # ============================================================================
-# Level 1 · Initial
+# Level 1 · Baseline
 # ============================================================================
   - number: 1
-    name: Initial
-    title: Level 1 (Initial) - PQC Maturity Model (PQCMM)
+    name: Baseline
+    title: Level 1 (Baseline) - PQC Maturity Model (PQCMM)
     description: A product at Level 1 has quantum-safe algorithms available for testing and evaluation, typically via manual configuration or beta features.
     summary: Level 1 means PQC is available for testing and evaluation. The vendor has started the journey — integration teams can begin compatibility assessments.
-    sourcePage: /wg/pqc/pqcmm/levels/1-initial/
+    sourcePage: /wg/pqc/pqcmm/levels/1-baseline/
 
     # Guidance sections, shown on the level page where "placement" says.
     sections:
@@ -897,7 +897,7 @@ levels:
         title: How to assess
         placement: before-assessment
         body: |-
-          At Level 2, generic claims are not sufficient — the assessor must verify specific algorithm names, parameter sets, standards references, and production documentation. At least one claim must be verified through an independent public source (e.g., NIST CMVP database) or a reproducible hands-on test. **A complete Level 2 assessment must also work through all [Level 1 questions](/wg/pqc/pqcmm/levels/1-initial/#assessment-questions).**
+          At Level 2, generic claims are not sufficient — the assessor must verify specific algorithm names, parameter sets, standards references, and production documentation. At least one claim must be verified through an independent public source (e.g., NIST CMVP database) or a reproducible hands-on test. **A complete Level 2 assessment must also work through all [Level 1 questions](/wg/pqc/pqcmm/levels/1-baseline/#assessment-questions).**
 
       - id: 2.s.4
         title: Suggested Procurement Actions
@@ -1351,7 +1351,7 @@ levels:
 
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
-      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-initial/#evidence-checklist) remain required.
+      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-baseline/#evidence-checklist) remain required.
       items:
         - id: 2.e.1
           text: GA release announcement or product changelog confirming production availability.
@@ -2038,7 +2038,7 @@ levels:
 
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
-      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-initial/#evidence-checklist) and [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#evidence-checklist) remain required.
+      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-baseline/#evidence-checklist) and [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#evidence-checklist) remain required.
       items:
         - id: 3.e.1
           text: Cryptographic inventory document or summary (publicly available or under NDA), covering every category in the Cryptographic Inventory Taxonomy.
@@ -2105,7 +2105,7 @@ levels:
         title: How to assess
         placement: before-assessment
         body: |-
-          At Level 3, the assessor must validate inventory completeness and SBOM accuracy using tooling, not just documentation review. The most significant findings at this level are gaps between what tools report and what the vendor discloses. **A complete Level 3 assessment must also work through all [Level 1](/wg/pqc/pqcmm/levels/1-initial/#assessment-questions) and [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#assessment-questions) questions.**
+          At Level 3, the assessor must validate inventory completeness and SBOM accuracy using tooling, not just documentation review. The most significant findings at this level are gaps between what tools report and what the vendor discloses. **A complete Level 3 assessment must also work through all [Level 1](/wg/pqc/pqcmm/levels/1-baseline/#assessment-questions) and [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#assessment-questions) questions.**
 
       - id: 3.s.4
         title: Suggested Procurement Actions
@@ -2141,7 +2141,7 @@ levels:
         title: How to assess
         placement: before-assessment
         body: |-
-          At Level 4, assessors must request and validate the CBOM directly — not just accept that one exists. The assessment must document how the CBOM was generated, how it was validated, and whether the assessor independently cross-checked it. Claims made solely on the basis of vendor documentation without any independent check must be flagged. **A complete Level 4 assessment must also work through all [Level 1](/wg/pqc/pqcmm/levels/1-initial/#assessment-questions), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#assessment-questions), and [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#assessment-questions) questions.**
+          At Level 4, assessors must request and validate the CBOM directly — not just accept that one exists. The assessment must document how the CBOM was generated, how it was validated, and whether the assessor independently cross-checked it. Claims made solely on the basis of vendor documentation without any independent check must be flagged. **A complete Level 4 assessment must also work through all [Level 1](/wg/pqc/pqcmm/levels/1-baseline/#assessment-questions), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#assessment-questions), and [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#assessment-questions) questions.**
 
       - id: 4.s.3
         title: Suggested Procurement Actions
@@ -2642,7 +2642,7 @@ levels:
 
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
-      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-initial/#evidence-checklist), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#evidence-checklist), and [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#evidence-checklist) remain required.
+      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-baseline/#evidence-checklist), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#evidence-checklist), and [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#evidence-checklist) remain required.
       items:
         - id: 4.e.1
           text: CBOM in a machine-readable format, for example CycloneDX with the cryptography extension.
@@ -2686,7 +2686,7 @@ levels:
         title: How to assess
         placement: before-assessment
         body: |-
-          At Level 5, claims must be verified directly — not accepted on the vendor's word. Every significant claim requires either an independent public database check (CMVP, CAVP) or an assessor-performed test with a recorded outcome. **A complete Level 5 assessment must also work through all [Level 1](/wg/pqc/pqcmm/levels/1-initial/#assessment-questions), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#assessment-questions), [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#assessment-questions), and [Level 4](/wg/pqc/pqcmm/levels/4-managed/#assessment-questions) questions.**
+          At Level 5, claims must be verified directly — not accepted on the vendor's word. Every significant claim requires either an independent public database check (CMVP, CAVP) or an assessor-performed test with a recorded outcome. **A complete Level 5 assessment must also work through all [Level 1](/wg/pqc/pqcmm/levels/1-baseline/#assessment-questions), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#assessment-questions), [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#assessment-questions), and [Level 4](/wg/pqc/pqcmm/levels/4-managed/#assessment-questions) questions.**
 
       - id: 5.s.3
         title: Suggested Procurement Actions
@@ -3215,7 +3215,7 @@ levels:
 
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
-      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-initial/#evidence-checklist), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#evidence-checklist), [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#evidence-checklist), and [Level 4](/wg/pqc/pqcmm/levels/4-managed/#evidence-checklist) remain required.
+      introduction: The items below are a level-specific summary of the artefacts a vendor should be able to produce. They can serve as a concise request list for an assessor, or as a self-assessment reference for a vendor preparing evidence before a formal assessment. The detailed requirements and acceptance criteria for each item are in the assessment questions above. All artefacts from [Level 1](/wg/pqc/pqcmm/levels/1-baseline/#evidence-checklist), [Level 2](/wg/pqc/pqcmm/levels/2-foundational/#evidence-checklist), [Level 3](/wg/pqc/pqcmm/levels/3-advanced/#evidence-checklist), and [Level 4](/wg/pqc/pqcmm/levels/4-managed/#evidence-checklist) remain required.
       items:
         - id: 5.e.1
           text: Product documentation confirming quantum-safe defaults with change instructions for legacy opt-in.
