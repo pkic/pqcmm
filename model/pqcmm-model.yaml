@@ -764,7 +764,7 @@ levels:
 
             - id: 1.5.3
               question: Can the quantum-safe feature be exercised in a test or sandbox environment accessible to the assessor?
-              guidance: "The assessor must attempt to exercise the feature independently. Record: environment type (vendor-hosted sandbox / trial licence / own installation), product version, the specific algorithm exercised, the test procedure, and the outcome. A feature that could only be observed in a vendor-controlled demonstration must be flagged as \"vendor-demonstrated, not independently reproduced\"."
+              guidance: "Record whether the assessor exercised the feature and, if so: environment type (vendor-hosted sandbox / trial licence / own installation), product version, the specific algorithm exercised, the test procedure, and the outcome. A feature that could only be observed in a vendor-controlled demonstration must be flagged as \"vendor-demonstrated, not independently reproduced\"."
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -781,15 +781,18 @@ levels:
                         label: Own installation
                       - value: vendor-demonstrated
                         label: Vendor-demonstrated, not independently reproduced
+                      - value: not-exercised
+                        label: Not exercised, documentation or source code review only
                   - key: algorithmExercised
                     label: Product version and algorithm exercised
                     type: text
-                    required: true
+                    required: false
+                    hint: Leave empty when the feature was not exercised.
                   - key: testProcedure
                     label: Test procedure and outcome
                     type: textarea
                     rows: 4
-                    required: true
+                    required: false
 
             - id: 1.5.4
               question: Has the vendor documented known interoperability limitations or incompatibilities with this quantum-safe standard implementation?
