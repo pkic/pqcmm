@@ -912,7 +912,7 @@ levels:
       introduction: "A product meets Level 2 when all Level 1 criteria are met, plus:"
       items:
         - id: 2.1.1
-          text: Quantum-safe algorithms are supported in the product's **core production functionality** — not only in a beta or preview channel.
+          text: Quantum-safe algorithms are supported in the product's **core functionality** in a **stable, generally available release**, not only in a beta or preview channel.
           assessmentQuestionIds:
             - 2.2.1
             - 2.2.2
