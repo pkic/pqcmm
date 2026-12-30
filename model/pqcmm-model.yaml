@@ -370,7 +370,7 @@ levels:
 
         The assessment report must record:
 
-        - **Evidence method** — documentation review, functional reproduction, or both.
+        - **Evidence method** — documentation review, source code review, or a test. Each is sufficient on its own at every level; record which was used.
         - **Cryptographic library** — library name and exact version; whether the library version's PQC support was independently confirmed from a public source; whether the library is currently maintained.
         - **Reproduction attempts** — for each: product version, environment type (vendor sandbox / trial licence / own installation), date, and outcome (succeeded / failed / partially reproduced).
         - **Documents reviewed** — for each: URL or reference, the product version it covers, and the date accessed.
