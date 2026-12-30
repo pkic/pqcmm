@@ -628,8 +628,8 @@ levels:
           kind: assessment
           questions:
             - id: 1.4.1
-              question: How is the quantum-safe feature enabled? Provide the specific configuration step, flag name, or API parameter.
-              guidance: Record the exact mechanism — configuration key, flag name, or API parameter name — and the documentation URL. Where possible, reproduce the enablement step in a test environment and record the outcome. A feature that cannot be enabled by following its published documentation is a finding.
+              question: Which quantum-safe features are identified for evaluation in the assessed configuration, and how is each enabled? Provide the specific configuration steps, flag names, or API parameters.
+              guidance: Identify the feature or features offered for evaluation. Level 1 needs the identified features to be available for evaluation, not every product feature. For each feature, record the documented enablement procedure as ordered steps, including the configuration key, flag name, or API parameter, any prerequisite such as a licence, release channel, or restart, the default state, and the documentation URL. Record this enablement record once and reuse it wherever a later question asks how a feature is enabled or whether a component is invoked in the assessed configuration. Where possible, reproduce each enablement procedure in a test environment and record the outcome. A feature that cannot be enabled by following its published documentation is a finding.
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -637,7 +637,19 @@ levels:
                     label: Exact enablement mechanism
                     type: text
                     required: true
-                    hint: Configuration key, flag name, or API parameter name.
+                    hint: Configuration key, flag name, or API parameter name. With several features, give the main one here and each feature in the enablement record below.
+                  - key: assessedFeatures
+                    label: Quantum-safe features identified for evaluation
+                    type: textarea
+                    rows: 3
+                    required: false
+                    hint: One feature per line, named as the product documentation names it.
+                  - key: enablementRecord
+                    label: Enablement procedure for each feature
+                    type: textarea
+                    rows: 5
+                    required: false
+                    hint: One entry per feature with the ordered steps, any prerequisite, and the default state (enabled or disabled).
                   - key: documentationUrl
                     label: Documentation URL for the enablement step
                     type: url
