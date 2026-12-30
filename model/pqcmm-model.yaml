@@ -102,6 +102,25 @@ levels:
         body: |-
           Note: Possessing an SBOM, CBOM, or an internal PQC risk assessment does not elevate a product beyond Level 0 on its own. While these artifacts are highly valuable for planning, a vendor can have all of them and still be in the very early stages of their quantum readiness journey with no actual quantum-safe implementation. Their presence or absence is recorded as separate risk indicators in the [Supplier Intake Questions](#supplier-intake-questions) below.
 
+      - id: 0.s.5
+        title: Assessed Product, Components and Deployment Modes
+        placement: after-criteria
+        body: |-
+          Criterion 0.1.3 identifies what is assessed. Record it once as a scope record, completed before the assessment starts, and reuse that record at every level instead of repeating it in each question. The terms below are used throughout the model:
+
+          - **Assessed product:** the named product or service at the declared version, as released and shipped, including bundled platforms and required external dependencies.
+          - **Component:** a separately identifiable part of the assessed product, such as a module, service, interface, plugin, or bundled library, that performs, invokes, or depends on a cryptographic operation. Components are identified in the Level 3 inventory.
+          - **In-scope component:** every component shipped in the assessed product version, whether or not it is enabled in the assessed configuration. Configuration guidance cannot remove a component from scope; it decides how the component is recorded, not whether it is assessed.
+          - **Required dependency:** a component the product cannot operate without in the assessed configuration, for example boot, update verification, internal integrity, key protection, or a required external service.
+          - **Optional feature:** a component that can be disabled without losing the declared functions.
+          - **Deployment mode:** a way the product is delivered or operated, for example as a cloud service, an on-premises appliance, a container, or an embedded component. Each deployment mode that differs in its cryptography is assessed as its own subject.
+
+          The scope record names the product and version, the deployment mode, the assessed configuration, the cryptographic functions covered, any exclusions with their reasons, and the environmental assumptions. A level applies to that record on the assessment date. It does not carry over to a later version, or to a deployment mode or materially different configuration that was not assessed; those need their own assessment, which may reuse evidence that still applies.
+
+          Being in scope means a component is recorded, not that it must meet every criterion. Each criterion states which components it applies to.
+
+          The scope record describes what was examined. It is not advice to defer security updates or to limit deployments to the assessed version.
+
       - id: 0.s.3
         title: Using Level 0
         placement: after-criteria
@@ -2072,7 +2091,7 @@ levels:
         body: |-
           A Level 3 cryptographic inventory must cover, at minimum, the following categories. For each category, list the algorithms, parameter sets, and components used — or mark the category *not applicable* with a justification.
 
-          Record each component as **used**, **present but not invoked** (with enablement or configuration evidence), or **not applicable** (absent from the assessed version, with a justification). Configuration decides how a component is recorded, not whether. The categories are:
+          Record each component as **used**, **present but not invoked** (with enablement or configuration evidence), or **not applicable** (absent from the assessed version, with a justification). Configuration decides how a component is recorded, not whether. Being recorded does not mean a component must meet every criterion; each criterion states which components it applies to. Where the product is assessed in more than one deployment mode, keep the record for each mode, since the same component can be invoked in one mode and not in another. The terms are defined in [Level 0](/wg/pqc/pqcmm/levels/0-none/). The categories are:
 
           - Data in transit (e.g., TLS, VPN, application protocols)
           - Data at rest (e.g., disk, database, object storage encryption)
