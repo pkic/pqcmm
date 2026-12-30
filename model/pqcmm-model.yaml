@@ -1892,7 +1892,7 @@ levels:
 
             - id: 3.6.2
               question: Does the product use random number generation appropriate for cryptographic key material?
-              guidance: Record the random bit generator, implementation and version, entropy source, instantiation and reseeding process, and the security strength required by each supported algorithm and parameter set. Check the applicable algorithm specification and random bit generation requirements. Distinguish seed length from entropy and security strength; do not apply a universal 256-bit seed threshold. Record unsupported assumptions, insufficient entropy, or failure to meet the applicable requirements as findings. For ML-KEM, consult FIPS 203 section 3.3 and Table 2.
+              guidance: Record the random bit generator, implementation and version, entropy source, instantiation and reseeding process, and the security strength required by each supported algorithm and parameter set. Check the applicable algorithm specification and random bit generation requirements. Distinguish seed length from entropy and security strength; do not apply a universal 256-bit seed threshold. Record unsupported assumptions, insufficient entropy, or failure to meet the applicable requirements as findings. For ML-KEM, consult FIPS 203 section 3.3 and Table 2. Record the security strength at which the provider is instantiated and compare it with the highest strength required by the parameter sets in the Level 3 inventory; a lower instantiated strength is a finding. For example, a CTR_DRBG instantiated with AES-128 supports at most 128 bits, which is enough for ML-KEM-512 but not for ML-KEM-1024 or ML-DSA-87, which need 256 bits. This can usually be checked from documentation or a CAVP or ESV certificate, without laboratory work.
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -1906,6 +1906,17 @@ levels:
                     type: textarea
                     rows: 3
                     required: true
+                    hint: For ML-DSA-44, FIPS 204 requires at least 128 bits and recommends 192; below 192 the claimed security category is 1.
+                  - key: rbgInstantiatedStrength
+                    label: Security strength at which the provider is instantiated
+                    type: text
+                    required: false
+                    hint: In bits, with its source, for example the provider documentation or a CAVP or ESV certificate.
+                  - key: entropySource
+                    label: Entropy source feeding the provider
+                    type: text
+                    required: false
+                    hint: Name the source and give its ESV certificate number where one exists. CAVP covers the DRBG implementation; ESV covers the entropy source.
                   - key: migrationChangesProvider
                     label: Migration changes the provider or its assumptions
                     type: select
@@ -2059,7 +2070,7 @@ levels:
           text: Long-lived exposure register covering confidentiality (including HNDL), integrity and authenticity (including TNFL), required lifetimes, affected trust dependencies, and protection or migration measures.
 
         - id: 3.e.7
-          text: Identification of the random bit generation provider used for PQC key material, the strength requirements applicable to the supported parameter sets, and whether the migration changes the provider, its configuration, or the deployment assumptions.
+          text: Identification of the random bit generation provider used for PQC key material, the security strength at which it is instantiated, the strength requirements applicable to the supported parameter sets, and whether the migration changes the provider, its configuration, or the deployment assumptions.
 
         - id: 3.e.8
           text: A production-representative test or deployment record demonstrating the quantum-safe configuration operating under realistic load.
