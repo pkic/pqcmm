@@ -2550,11 +2550,12 @@ levels:
                     type: textarea
                     rows: 4
                     required: true
-                    hint: For example X25519+ML-KEM-768 for TLS 1.3 key exchange.
+                    hint: For example X25519+ML-KEM-768 for TLS 1.3 key exchange. Enter "none" when hybrid is not supported.
                   - key: referenceStandard
                     label: Reference standard or draft, including version
                     type: text
                     required: true
+                    hint: Enter "none" when hybrid is not supported.
                   - key: interoperabilityOutcome
                     label: Interoperability outcome against a reference implementation
                     type: select
@@ -2584,11 +2585,12 @@ levels:
                     type: textarea
                     rows: 4
                     required: true
-                    hint: For example id-MLDSA65-RSA2048-PKCS15-SHA256.
+                    hint: For example id-MLDSA65-RSA2048-PKCS15-SHA256. Enter "none" when composite is not supported.
                   - key: referenceStandard
                     label: Reference standard or draft, including version
                     type: text
                     required: true
+                    hint: Enter "none" when composite is not supported.
                   - key: deviations
                     label: Deviations from the published scheme and the vendor's explanation
                     type: textarea
@@ -2607,7 +2609,7 @@ levels:
                     type: textarea
                     rows: 5
                     required: true
-                    hint: One row per protocol, feature, or configuration, with the specific scheme.
+                    hint: One row per protocol, feature, or configuration, with the specific scheme. Enter "none" when neither is supported.
                   - key: documentationUrl
                     label: Configuration or documentation URL
                     type: url
