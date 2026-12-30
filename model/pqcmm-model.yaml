@@ -882,7 +882,7 @@ levels:
         title: Scope
         placement: after-criteria
         body: |-
-          Level 2 does **not** require full cryptographic inventory, crypto agility, or the feature to be enabled by default.
+          Level 2 does **not** require full cryptographic inventory, crypto agility, or the feature to be enabled by default. The PQCMM does not prescribe a specific algorithm or parameter set at any level; see the [model's design principle on algorithm-neutral criteria](/wg/pqc/pqcmm/#design-principles).
 
           > [!NOTE]
           > **Why no cryptographic inventory at Level 2?**
@@ -920,7 +920,7 @@ levels:
             - 2.2.5
 
         - id: 2.1.2
-          text: The implementation demonstrates **compatibility with at least one post-quantum cryptography standard** published or recognised by a national or international standards body (such as NIST, ETSI, ISO/IEC, IETF, or an equivalent national authority), as applicable to the product's target markets. The PQCMM does not prescribe a specific algorithm; see the [model's design principle on algorithm-neutral criteria](/wg/pqc/pqcmm/#design-principles).
+          text: The implementation demonstrates **compatibility with at least one post-quantum cryptography standard** published or recognised by a national or international standards body (such as NIST, ETSI, ISO/IEC, IETF, or an equivalent national authority), as applicable to the product's target markets.
           assessmentQuestionIds:
             - 2.3.1
 
@@ -2716,7 +2716,7 @@ levels:
             - 5.3.3
 
         - id: 5.1.3
-          text: The product primarily follows post-quantum cryptography standards approved by a recognised national or international standards body (such as NIST, ETSI, or ISO/IEC), as applicable to the product's target markets. The PQCMM does not prescribe a specific algorithm or parameter set; see the [model's design principle on algorithm-neutral criteria](/wg/pqc/pqcmm/#design-principles).
+          text: The product primarily follows post-quantum cryptography standards approved by a recognised national or international standards body (such as NIST, ETSI, or ISO/IEC), as applicable to the product's target markets.
           assessmentQuestionIds:
             - 5.4.1
             - 5.4.2
